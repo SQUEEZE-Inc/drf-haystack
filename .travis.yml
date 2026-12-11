@@ -54,7 +54,7 @@ after_success:
   coveralls
 
 script:
-  - python setup.py test
+  - bash scripts/verify.sh legacy
 
 env:
   matrix:
